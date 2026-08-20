@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catur Jawa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<div class="ornament">꧁ ꧂</div>
+<h1>CATUR JAWA</h1>
+<p>Permainan strategi bernuansa budaya Jawa</p>
+</header>
+<div class="game-info">
+<div class="turn"><span>Giliran</span><strong id="turnText">Pemain Jawa</strong></div>
+<button id="resetBtn">↻ Mulai Ulang</button>
+</div>
+<div id="board" class="board"></div>
+<div class="legend">
+<div><span class="legend-piece white">♔</span> Jawa</div>
+<div><span class="legend-piece black">♚</span> Lawan</div>
+</div>
+</div>
+<div id="winnerModal" class="modal hidden">
+<div class="modal-content">
+<div class="trophy">🏆</div>
+<h2 id="winnerText">Pemain Menang!</h2>
+<p>Permainan telah selesai.</p>
+<button id="playAgain">Main Lagi</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
